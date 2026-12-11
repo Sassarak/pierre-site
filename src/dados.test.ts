@@ -42,8 +42,8 @@ describe('links', () => {
 });
 
 describe('conteúdo', () => {
-  it('toda foto tem evento', () => {
-    for (const f of fotos) expect(f.evento.trim(), f.arquivo).not.toBe('');
+  it('toda foto tem descrição para leitor de tela', () => {
+    for (const f of fotos) expect(f.descricao.trim(), f.arquivo).not.toBe('');
   });
   it('nome preenchido', () => {
     expect(site.nome.trim()).not.toBe('');

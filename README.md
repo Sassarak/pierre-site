@@ -5,7 +5,7 @@ Página única para fechar datas: WhatsApp na primeira tela e no fim, onde já t
 ## Como editar (sem código)
 1. Entre em **https://app.pagescms.org** com a conta do GitHub e escolha este repositório.
 2. **Agenda**: adicione data, evento e cidade. Datas que passaram somem sozinhas do site (fuso de São Paulo). Sem nenhuma data futura, a seção some.
-3. **Fotos**: adicione uma foto (JPG/PNG/WebP, do jeito que sair do celular), o evento e o fotógrafo. A **1ª da lista é a capa** da primeira tela. Arraste para mudar a ordem.
+3. **Fotos**: adicione uma foto (JPG/PNG/WebP, do jeito que sair do celular), o fotógrafo (com @ vira link do Instagram), a descrição e, se quiser, o evento. A **1ª da lista é a capa** da primeira tela. Arraste para mudar a ordem.
 4. **Textos e links**: nome, frase, bio, WhatsApp, vídeo de destaque, Spotify, onde já tocou e redes.
 5. Salvou = publicou (a Vercel atualiza o site em ~1 minuto).
 

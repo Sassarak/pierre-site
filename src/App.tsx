@@ -27,7 +27,18 @@ function BotaoContratar({ classe = '', refLink }: { classe?: string; refLink?: R
 }
 
 function Credito({ foto }: { foto: Foto }) {
-  return <span className="credito">foto: {foto.credito?.trim() || 'autor a identificar'}</span>;
+  const c = foto.credito?.trim();
+  if (c?.startsWith('@')) {
+    return (
+      <span className="credito">
+        foto:{' '}
+        <a href={`https://www.instagram.com/${c.slice(1)}/`} target="_blank" rel="noopener noreferrer">
+          {c}
+        </a>
+      </span>
+    );
+  }
+  return <span className="credito">foto: {c || 'autor a identificar'}</span>;
 }
 
 function VideoDestaque({ id }: { id: string }) {
@@ -71,7 +82,7 @@ export default function App() {
       <header className="hero">
         {capa && (
           <div className="hero__foto">
-            <img src={fotoWeb(capa.arquivo)} alt={capa.descricao || `${site.nome} em ${capa.evento}`} fetchPriority="high" />
+            <img src={fotoWeb(capa.arquivo)} alt={capa.descricao || site.nome} fetchPriority="high" />
             <Credito foto={capa} />
           </div>
         )}
@@ -148,9 +159,10 @@ export default function App() {
             <ul className="galeria">
               {fotos.slice(1).map((f) => (
                 <li key={f.arquivo}>
-                  <img src={fotoWeb(f.arquivo, true)} alt={f.descricao || `${site.nome} em ${f.evento}`} loading="lazy" />
+                  <img src={fotoWeb(f.arquivo, true)} alt={f.descricao || site.nome} loading="lazy" />
                   <span className="galeria__legenda">
-                    {f.evento} · <Credito foto={f} />
+                    {f.evento?.trim() && <>{f.evento} · </>}
+                    <Credito foto={f} />
                   </span>
                 </li>
               ))}

@@ -1,38 +1,80 @@
 [
   {
-    "arquivo": "/fotos/provisoria-1.jpg",
-    "evento": "Evento provisório 1",
-    "credito": "Fotógrafo provisório",
-    "descricao": "Foto provisória 1"
+    "arquivo": "/fotos/pierre-01.jpg",
+    "evento": "Arquibancada",
+    "credito": "@ickfilms",
+    "descricao": "Pierre de costas na cabine, de frente para a pista lotada"
   },
   {
-    "arquivo": "/fotos/provisoria-2.jpg",
-    "evento": "Evento provisório 2",
+    "arquivo": "/fotos/pierre-02.jpg",
+    "evento": "Red Bull",
     "credito": "",
-    "descricao": "Foto provisória 2"
+    "descricao": "Pierre na cabine embaixo do letreiro neon da Red Bull"
   },
   {
-    "arquivo": "/fotos/provisoria-3.jpg",
-    "evento": "Evento provisório 3",
-    "credito": "Fotógrafo provisório",
-    "descricao": "Foto provisória 3"
-  },
-  {
-    "arquivo": "/fotos/provisoria-4.jpg",
-    "evento": "Evento provisório 4",
+    "arquivo": "/fotos/pierre-03.jpg",
+    "evento": "",
     "credito": "",
-    "descricao": "Foto provisória 4"
+    "descricao": "Vista da cabine para a pista cheia, com luz amarela"
   },
   {
-    "arquivo": "/fotos/provisoria-5.jpg",
-    "evento": "Evento provisório 1",
-    "credito": "Fotógrafo provisório",
-    "descricao": "Foto provisória 5"
+    "arquivo": "/fotos/pierre-04.jpg",
+    "evento": "",
+    "credito": "@jotape.dzn",
+    "descricao": "Pierre com a mão para o alto na frente do telão iluminado"
   },
   {
-    "arquivo": "/fotos/provisoria-6.jpg",
-    "evento": "Evento provisório 2",
+    "arquivo": "/fotos/pierre-05.jpg",
+    "evento": "",
+    "credito": "@matheusdreossi_",
+    "descricao": "Pierre mixando com luz vermelha e telão de hexágonos"
+  },
+  {
+    "arquivo": "/fotos/pierre-06.jpg",
+    "evento": "Atléticas Horror Story",
+    "credito": "@ickfilms",
+    "descricao": "Pierre de máscara na cabine, braços abertos"
+  },
+  {
+    "arquivo": "/fotos/pierre-07.jpg",
+    "evento": "",
     "credito": "",
-    "descricao": "Foto provisória 6"
+    "descricao": "Pierre com o público em um festival a céu aberto"
+  },
+  {
+    "arquivo": "/fotos/pierre-08.jpg",
+    "evento": "",
+    "credito": "@Oluap___",
+    "descricao": "Pierre de camiseta vermelha mexendo no mixer"
+  },
+  {
+    "arquivo": "/fotos/pierre-09.jpg",
+    "evento": "",
+    "credito": "@matheusdreossi_",
+    "descricao": "Pierre na cabine com luz vermelha forte"
+  },
+  {
+    "arquivo": "/fotos/pierre-10.jpg",
+    "evento": "",
+    "credito": "",
+    "descricao": "Pierre na cabine com o nome dele no telão"
+  },
+  {
+    "arquivo": "/fotos/pierre-11.jpg",
+    "evento": "",
+    "credito": "@ickfilms",
+    "descricao": "Pierre com a mão para o alto e o público em volta"
+  },
+  {
+    "arquivo": "/fotos/pierre-12.jpg",
+    "evento": "",
+    "credito": "",
+    "descricao": "Pierre de branco na cabine com luz azul"
+  },
+  {
+    "arquivo": "/fotos/pierre-13.jpg",
+    "evento": "",
+    "credito": "@jotape.dzn",
+    "descricao": "Pierre mixando com luz azul e bolhas no ar"
   }
 ]

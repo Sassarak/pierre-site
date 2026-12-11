@@ -39,14 +39,14 @@ content:
         type: image
         required: true
       - name: evento
-        label: Evento
+        label: Evento (opcional)
         type: string
-        required: true
       - name: credito
-        label: Fotógrafo (deixe vazio se não souber)
+        label: "Fotógrafo (ex.: @ickfilms; com @ vira link do Instagram; vazio = autor a identificar)"
         type: string
       - name: descricao
         label: Descrição para leitor de tela (ex.: Pierre na cabine com a pista cheia)
+        required: true
         type: string
 
   - name: site

@@ -1,7 +1,7 @@
 import { nomeWeb } from './fotos-nome.js';
 
 export type Data = { data: string; evento: string; cidade: string; link?: string };
-export type Foto = { arquivo: string; evento: string; credito?: string; descricao?: string };
+export type Foto = { arquivo: string; evento?: string; credito?: string; descricao?: string };
 
 /** Hoje no fuso de São Paulo, como AAAA-MM-DD. */
 export function hojeSP(agora = new Date()): string {
