@@ -1,0 +1,38 @@
+[
+  {
+    "arquivo": "/fotos/provisoria-1.jpg",
+    "evento": "Evento provisório 1",
+    "credito": "Fotógrafo provisório",
+    "descricao": "Foto provisória 1"
+  },
+  {
+    "arquivo": "/fotos/provisoria-2.jpg",
+    "evento": "Evento provisório 2",
+    "credito": "",
+    "descricao": "Foto provisória 2"
+  },
+  {
+    "arquivo": "/fotos/provisoria-3.jpg",
+    "evento": "Evento provisório 3",
+    "credito": "Fotógrafo provisório",
+    "descricao": "Foto provisória 3"
+  },
+  {
+    "arquivo": "/fotos/provisoria-4.jpg",
+    "evento": "Evento provisório 4",
+    "credito": "",
+    "descricao": "Foto provisória 4"
+  },
+  {
+    "arquivo": "/fotos/provisoria-5.jpg",
+    "evento": "Evento provisório 1",
+    "credito": "Fotógrafo provisório",
+    "descricao": "Foto provisória 5"
+  },
+  {
+    "arquivo": "/fotos/provisoria-6.jpg",
+    "evento": "Evento provisório 2",
+    "credito": "",
+    "descricao": "Foto provisória 6"
+  }
+]

@@ -1,0 +1,76 @@
+# Painel de edição (Pages CMS: https://app.pagescms.org). Entre com a conta do GitHub e escolha este repositório.
+# Salvar no painel = commit na main = a Vercel publica sozinha.
+media:
+  input: fotos
+  output: /fotos
+  extensions: [jpg, jpeg, png, webp]
+
+content:
+  - name: agenda
+    label: Agenda
+    type: file
+    path: content/agenda.json
+    list: true
+    fields:
+      - name: data
+        label: Data
+        type: date
+        required: true
+      - name: evento
+        label: Evento
+        type: string
+        required: true
+      - name: cidade
+        label: Cidade
+        type: string
+        required: true
+      - name: link
+        label: Link do ingresso (opcional)
+        type: string
+
+  - name: fotos
+    label: Fotos
+    type: file
+    path: content/fotos.json
+    list: true
+    fields:
+      - name: arquivo
+        label: Foto
+        type: image
+        required: true
+      - name: evento
+        label: Evento
+        type: string
+        required: true
+      - name: credito
+        label: Fotógrafo (deixe vazio se não souber)
+        type: string
+      - name: descricao
+        label: Descrição para leitor de tela (ex.: Pierre na cabine com a pista cheia)
+        type: string
+
+  - name: site
+    label: Textos e links
+    type: file
+    path: content/site.json
+    fields:
+      - { name: nome, label: Nome artístico, type: string, required: true }
+      - { name: chamada, label: Frase da primeira tela, type: string }
+      - { name: bio, label: Bio curta, type: text }
+      - { name: cidade, label: Cidade / região, type: string }
+      - { name: whatsapp, label: "WhatsApp de contratação (só números, com 55 e DDD)", type: string }
+      - { name: mensagem_whatsapp, label: Mensagem pronta do WhatsApp, type: string }
+      - { name: video_destaque_youtube, label: Link do vídeo de destaque no YouTube, type: string }
+      - { name: spotify_artista, label: Link do perfil no Spotify (player), type: string }
+      - name: onde_ja_tocou
+        label: Onde já tocou
+        type: string
+        list: true
+      - name: redes
+        label: Redes
+        type: object
+        fields:
+          - { name: instagram, label: Instagram (link), type: string }
+          - { name: spotify, label: Spotify (link), type: string }
+          - { name: youtube, label: YouTube (link), type: string }
+          - { name: soundcloud, label: SoundCloud (link), type: string }

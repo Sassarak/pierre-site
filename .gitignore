@@ -1,0 +1,6 @@
+node_modules
+dist
+public/fotos-web
+.env*
+.vercel
+*.tsbuildinfo
