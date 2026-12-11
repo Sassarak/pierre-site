@@ -6,12 +6,18 @@
   "whatsapp": "",
   "mensagem_whatsapp": "Oi, Pierre! Vim pelo site e quero ver uma data.",
   "video_destaque_youtube": "",
-  "spotify_artista": "",
-  "onde_ja_tocou": ["Evento provisório 1", "Evento provisório 2", "Evento provisório 3", "Evento provisório 4"],
+  "spotify_artista": "https://open.spotify.com/artist/5fve0UqWY7ecktZSn9t0aq",
+  "onde_ja_tocou": [
+    "Red Bull Soltão o Beat",
+    "Sparta",
+    "Resort da LawLaw",
+    "Bloco California 2025",
+    "Circo"
+  ],
   "redes": {
-    "instagram": "",
-    "spotify": "",
-    "youtube": "",
-    "soundcloud": ""
+    "instagram": "https://www.instagram.com/djpierreobom/",
+    "spotify": "https://open.spotify.com/artist/5fve0UqWY7ecktZSn9t0aq",
+    "youtube": "https://www.youtube.com/@DJPierreOBom",
+    "soundcloud": "https://soundcloud.com/djpierreobom"
   }
 }
