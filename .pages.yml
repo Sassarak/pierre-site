@@ -60,7 +60,10 @@ content:
       - { name: cidade, label: Cidade / região, type: string }
       - { name: whatsapp, label: "WhatsApp de contratação (só números, com 55 e DDD)", type: string }
       - { name: mensagem_whatsapp, label: Mensagem pronta do WhatsApp, type: string }
-      - { name: video_destaque_youtube, label: Link do vídeo de destaque no YouTube, type: string }
+      - name: videos_youtube
+        label: Vídeos do YouTube (o 1º fica grande)
+        type: string
+        list: true
       - { name: spotify_artista, label: Link do perfil no Spotify (player), type: string }
       - name: onde_ja_tocou
         label: Onde já tocou

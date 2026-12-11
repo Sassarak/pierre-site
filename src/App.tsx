@@ -41,19 +41,19 @@ function Credito({ foto }: { foto: Foto }) {
   return <span className="credito">foto: {c || 'autor a identificar'}</span>;
 }
 
-function VideoDestaque({ id }: { id: string }) {
+function VideoDestaque({ id, numero }: { id: string; numero: number }) {
   const [tocar, setTocar] = useState(false);
   return (
     <div className="video">
       {tocar ? (
         <iframe
           src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1`}
-          title="Vídeo de show"
+          title={`Vídeo de show ${numero}`}
           allow="autoplay; encrypted-media; picture-in-picture"
           allowFullScreen
         />
       ) : (
-        <button className="video__capa" onClick={() => setTocar(true)} aria-label="Assistir o vídeo de show">
+        <button className="video__capa" onClick={() => setTocar(true)} aria-label={`Assistir o vídeo de show ${numero}`}>
           <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading="lazy" />
           <span className="video__play" aria-hidden="true">▶</span>
         </button>
@@ -64,7 +64,7 @@ function VideoDestaque({ id }: { id: string }) {
 
 export default function App() {
   const capa = fotos[0];
-  const video = idYouTube(site.video_destaque_youtube);
+  const videos = site.videos_youtube.map(idYouTube).filter((v): v is string => !!v);
   const spotify = embedSpotify(site.spotify_artista);
   // A barra fixa só aparece quando o botão da primeira tela sai de vista (sem dois botões iguais na tela).
   const botaoHero = useRef<HTMLAnchorElement>(null);
@@ -97,10 +97,14 @@ export default function App() {
       </header>
 
       <main>
-        {video && (
+        {videos.length > 0 && (
           <section className="secao container" aria-labelledby="t-video">
             <h2 id="t-video" className="display">NA PISTA</h2>
-            <VideoDestaque id={video} />
+            <div className="videos">
+              {videos.map((id, i) => (
+                <VideoDestaque key={id} id={id} numero={i + 1} />
+              ))}
+            </div>
           </section>
         )}
 
@@ -174,7 +178,7 @@ export default function App() {
           <h2 id="t-contato" className="display">
             SUA FESTA, <span className="destaque">MEU SOM.</span>
           </h2>
-          <p>{site.bio}</p>
+          {site.bio.trim() && <p>{site.bio}</p>}
           {temWhats ? <BotaoContratar /> : <p className="aviso">Falta cadastrar o WhatsApp de contratação no painel.</p>}
         </section>
       </main>

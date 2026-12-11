@@ -1,11 +1,15 @@
 {
   "nome": "Pierre o Bom",
   "chamada": "Funk na pista do começo ao fim.",
-  "bio": "DJ e produtor musical. TEXTO PROVISÓRIO: troque por 2 ou 3 linhas sobre o Pierre.",
+  "bio": "",
   "cidade": "Ribeirão Preto e região",
   "whatsapp": "5511992708660",
   "mensagem_whatsapp": "Oi, Bernardo! Vim pelo site do Pierre o Bom e quero ver uma data.",
-  "video_destaque_youtube": "",
+  "videos_youtube": [
+    "https://youtu.be/ZEy-ga927k8",
+    "https://youtu.be/iC8WgVXYQUg",
+    "https://youtu.be/rJuW_5I23-E"
+  ],
   "spotify_artista": "https://open.spotify.com/artist/5fve0UqWY7ecktZSn9t0aq",
   "onde_ja_tocou": [
     "Red Bull Soltão o Beat",

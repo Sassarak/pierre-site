@@ -45,6 +45,9 @@ describe('conteúdo', () => {
   it('toda foto tem descrição para leitor de tela', () => {
     for (const f of fotos) expect(f.descricao.trim(), f.arquivo).not.toBe('');
   });
+  it('todo vídeo é um link de vídeo do YouTube (não de canal)', () => {
+    for (const v of site.videos_youtube) expect(idYouTube(v), v).not.toBeNull();
+  });
   it('nome preenchido', () => {
     expect(site.nome.trim()).not.toBe('');
   });
