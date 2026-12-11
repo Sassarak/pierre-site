@@ -6,13 +6,13 @@
   --cor-borda-campo: #6b6b6b;
   --cor-texto: #f2f2f2;
   --cor-texto-2: #bdbdbd;
-  --cor-acento: #ffd000; /* PROVISÓRIO: trocar pela cor do Pierre quando vier o logo */
+  --cor-acento: #ffb3d1; /* rosa claro do Pierre */
   --cor-sobre-acento: #050505;
   --brilho: 0 0 0 1px color-mix(in srgb, var(--cor-acento) 55%, transparent),
     0 0 22px color-mix(in srgb, var(--cor-acento) 22%, transparent);
-  --fonte-titulo: 'Anton', Impact, sans-serif;
-  --altura-titulo: 1.15;
-  --fonte-texto: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fonte-titulo: 'Archivo Black', 'Arial Black', sans-serif;
+  --altura-titulo: 1.1;
+  --fonte-texto: 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --raio: 16px;
   --raio-pilula: 999px;
   --toque-min: 44px;
@@ -68,13 +68,14 @@ a { color: inherit; }
 }
 .hero__foto .credito { position: absolute; top: 12px; left: 12px; z-index: 1; background: color-mix(in srgb, var(--cor-fundo) 80%, transparent); padding: 4px 10px; border-radius: var(--raio-pilula); }
 .hero__texto { position: relative; padding-block: 0 calc(56px + env(safe-area-inset-bottom)); }
-.hero__nome { font-size: clamp(56px, 16vw, 148px); }
+.hero__nome { margin: 4px 0 0; }
+.hero__nome img { width: min(100%, 640px); height: auto; filter: drop-shadow(0 2px 18px rgba(0, 0, 0, 0.6)); }
 .hero__chamada { font-size: clamp(18px, 2.4vw, 24px); margin: 8px 0 24px; max-width: 34ch; }
 .credito { font-size: 12px; color: var(--cor-texto-2); }
 
 /* seções */
 .secao { padding-block: 48px; border-top: 1px solid var(--cor-borda); }
-.secao h2 { font-size: clamp(36px, 7vw, 64px); margin-bottom: 20px; }
+.secao h2 { font-size: clamp(30px, 6vw, 56px); margin-bottom: 20px; }
 
 .video { aspect-ratio: 16 / 9; border-radius: var(--raio); overflow: hidden; background: var(--cor-superficie); }
 .video iframe, .video__capa { width: 100%; height: 100%; border: 0; }
@@ -91,7 +92,7 @@ a { color: inherit; }
 
 .agenda { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
 .agenda__item { display: flex; align-items: center; gap: 16px; background: var(--cor-superficie); border: 1px solid var(--cor-borda); border-radius: var(--raio); padding: 14px 18px; }
-.agenda__data { font-size: 36px; color: var(--cor-acento); min-width: 3.4ch; }
+.agenda__data { font-size: 30px; color: var(--cor-acento); min-width: 3.4ch; }
 .agenda__data small { font-size: 16px; color: var(--cor-texto-2); }
 .agenda__info { display: grid; flex: 1; }
 .agenda__info span { color: var(--cor-texto-2); }

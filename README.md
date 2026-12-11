@@ -14,4 +14,4 @@ Campo vazio = a seção não aparece (nada de "em breve").
 ## Para quem mexe no código
 - `npm install`, `npm run dev`, `npm test`, `npm run build`.
 - Conteúdo em `content/*.json`; fotos enviadas em `fotos/` (originais). O build gera as versões leves em `public/fotos-web/` (WebP 1600 e 600 px), fora do git.
-- Cor de destaque: só `--cor-acento` em `src/estilo.css` (provisória até vir o logo).
+- Cor de destaque: só `--cor-acento` em `src/estilo.css` (rosa claro #ffb3d1).

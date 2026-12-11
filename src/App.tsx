@@ -77,9 +77,8 @@ export default function App() {
         )}
         <div className="hero__texto container">
           <p className="rotulo">DJ · {site.cidade}</p>
-          <h1 className="display hero__nome">
-            {site.nome}
-            <span className="destaque">.</span>
+          <h1 className="hero__nome">
+            <img src="/logo.webp" alt={site.nome} width={1200} height={427} />
           </h1>
           <p className="hero__chamada">{site.chamada}</p>
           <BotaoContratar refLink={botaoHero} />
